@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Каталог</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+<a href="index.html">Главная</a> |
+<a href="second.html">Каталог</a> |
+<a href="third.html">О нас</a>
+</nav>
+
+<h1>Каталог</h1>
+
+
+<input type="number" placeholder="Цена до..." oninput="filterProducts(this.value)">
+<div id="cart"></div>
+<button onclick="clearCart()">Очистить корзину</button>
+<button onclick="pay()">Оплатить</button>
+
+<ul>
+<li class="product" data-price="100"><img src="img/witch.jpeg"><p>Witch</p><button onclick="addToCart(1)">Добавить</button></li>
+<li class="product" data-price="150"><img src="img/Hogs.webp"><p>Hogs</p><button onclick="addToCart(2)">Добавить</button></li>
+<li class="product" data-price="300"><img src="img/megaknight.png"><p>MegaKnight</p><button onclick="addToCart(3)">Добавить</button></li>
+<li class="product" data-price="200"><img src="img/valkyrie.webp"><p>Valkyrie</p><button onclick="addToCart(4)">Добавить</button></li>
+</ul>
+
+
+<script src="js/script.js"></script>
+</body>
+</html>
